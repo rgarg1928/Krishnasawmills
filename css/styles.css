@@ -1,0 +1,413 @@
+/* 
+ * Krishna Saw Mills - Global Styles 
+ * Colors: 
+ * Dark Brown: #5D4037
+ * Wood Gold: #C89B3C
+ * White: #FFFFFF
+ * Charcoal Black: #222222
+ */
+
+:root {
+  --primary-color: #5D4037;
+  --secondary-color: #C89B3C;
+  --text-color: #222222;
+  --bg-color: #FFFFFF;
+  --light-bg: #f9f6f0;
+  --transition: all 0.3s ease;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+}
+
+/* Typography & Utilities */
+.text-primary-custom { color: var(--primary-color) !important; }
+.text-secondary-custom { color: var(--secondary-color) !important; }
+.bg-primary-custom { background-color: var(--primary-color) !important; }
+.bg-secondary-custom { background-color: var(--secondary-color) !important; }
+.bg-light-custom { background-color: var(--light-bg) !important; }
+
+/* Navigation */
+.navbar {
+  background-color: #000000 !important;
+  padding: 1rem 0;
+  transition: var(--transition);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+}
+.navbar-brand img {
+  max-height: 80px;
+  width: auto;
+  object-fit: contain;
+}
+.navbar-brand span {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+  margin-left: 10px;
+}
+.nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+  margin: 0 10px;
+  position: relative;
+  transition: var(--transition);
+}
+.nav-link:hover, .nav-link.active {
+  color: var(--secondary-color) !important;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--secondary-color);
+  transition: var(--transition);
+}
+.nav-link:hover::after, .nav-link.active::after {
+  width: 100%;
+}
+
+/* Buttons */
+.btn-custom {
+  background-color: var(--secondary-color);
+  color: var(--bg-color);
+  padding: 12px 30px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 2px solid var(--secondary-color);
+  transition: var(--transition);
+}
+.btn-custom:hover {
+  background-color: transparent;
+  color: var(--secondary-color);
+}
+.btn-outline-custom {
+  background-color: transparent;
+  color: var(--secondary-color);
+  padding: 12px 30px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 2px solid var(--secondary-color);
+  transition: var(--transition);
+}
+.btn-outline-custom:hover {
+  background-color: var(--secondary-color);
+  color: var(--bg-color);
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(rgba(34, 34, 34, 0.7), rgba(93, 64, 55, 0.8)), url('../public/hero-premium.png') center/cover no-repeat;
+  color: var(--bg-color);
+  padding: 100px 0;
+}
+.hero-title {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  color: var(--bg-color);
+}
+.hero-description {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  max-width: 800px;
+  line-height: 1.8;
+}
+
+/* Cards & Hover Effects */
+.card-custom {
+  border: none;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  transition: var(--transition);
+  height: 100%;
+  background: var(--bg-color);
+}
+.card-custom:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+.card-icon {
+  font-size: 3rem;
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+}
+.process-card {
+  padding: 40px 20px;
+  text-align: center;
+  border-bottom: 4px solid var(--secondary-color);
+}
+
+/* Products Section */
+.product-card .card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+.product-card .card-body {
+  padding: 25px;
+}
+.product-badge {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+/* Call To Action */
+.cta-section {
+  background-color: var(--primary-color);
+  color: var(--bg-color);
+  padding: 80px 0;
+  text-align: center;
+}
+.cta-title {
+  color: var(--secondary-color);
+}
+
+/* Footer */
+.footer {
+  background-color: var(--text-color);
+  color: #ccc;
+  padding: 60px 0 20px;
+}
+.footer-title {
+  color: var(--bg-color);
+  margin-bottom: 25px;
+  font-size: 1.3rem;
+}
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 10px;
+  transition: var(--transition);
+}
+.footer-link:hover {
+  color: var(--secondary-color);
+  padding-left: 5px;
+}
+.social-icons a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--bg-color);
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  margin-right: 10px;
+  transition: var(--transition);
+}
+.social-icons a:hover {
+  background-color: var(--secondary-color);
+}
+
+/* Sections */
+.section-padding {
+  padding: 100px 0;
+}
+.section-title {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 15px;
+  position: relative;
+  display: inline-block;
+}
+.section-title::after {
+  content: '';
+  position: absolute;
+  width: 60px;
+  height: 3px;
+  background-color: var(--secondary-color);
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.text-start .section-title::after {
+  left: 0;
+  transform: none;
+}
+
+/* ==========================================
+   Comprehensive Responsive Design (All Sizes)
+   ========================================== */
+
+/* Extra Small (xs) - Mobile Phones */
+@media (max-width: 575.98px) {
+  .hero-title { font-size: 2.2rem; }
+  .hero-description { font-size: 1rem; }
+  .section-title { font-size: 2rem; }
+  .section-padding { padding: 50px 0; }
+  .navbar-brand img { max-height: 50px; }
+  .card-icon { font-size: 2.5rem; }
+  .footer-title { font-size: 1.2rem; }
+}
+
+/* Small (sm) - Larger Mobile Phones */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .hero-title { font-size: 2.8rem; }
+  .section-title { font-size: 2.2rem; }
+  .section-padding { padding: 60px 0; }
+  .navbar-brand img { max-height: 60px; }
+}
+
+/* Medium (md) - Tablets */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .hero-title { font-size: 3.2rem; }
+  .section-title { font-size: 2.5rem; }
+  .section-padding { padding: 80px 0; }
+  .navbar-brand img { max-height: 70px; }
+}
+
+/* Large (lg) - Desktops */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .hero-title { font-size: 3.5rem; }
+  .section-title { font-size: 2.5rem; }
+  .section-padding { padding: 100px 0; }
+  .navbar-brand img { max-height: 80px; }
+}
+
+/* Extra Large (xl) - Large Desktops */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .hero-title { font-size: 4rem; }
+  .hero-description { font-size: 1.2rem; }
+  .section-padding { padding: 110px 0; }
+}
+
+/* Extra Extra Large (xxl) - Massive Screens / TV */
+@media (min-width: 1400px) {
+  .container { max-width: 1320px; }
+  .hero-title { font-size: 4.5rem; }
+  .hero-description { font-size: 1.3rem; }
+  .section-padding { padding: 130px 0; }
+  .card-custom { padding: 20px; }
+  .navbar-brand img { max-height: 90px; }
+}
+
+/* General Layout Fixes for Mobile Menus & Footers */
+@media (max-width: 991.98px) {
+  .footer { text-align: center; }
+  .footer .text-start { text-align: center !important; }
+  .nav-link { padding-left: 0; text-align: left; border-bottom: 1px solid #222; }
+  .nav-link::after { display: none; }
+  .navbar-collapse { padding-top: 15px; }
+  .goog-te-gadget .goog-te-combo { margin: 15px 0 0 0 !important; }
+}
+
+/* Google Translate Customization */
+#google_translate_element {
+  display: flex;
+  align-items: center;
+}
+.goog-te-gadget {
+  font-family: 'Inter', sans-serif !important;
+  color: transparent !important;
+  font-size: 0 !important;
+}
+.goog-te-gadget .goog-te-combo {
+  background-color: transparent !important;
+  color: #ffffff !important;
+  border: none !important;
+  font-size: 1rem !important;
+  font-weight: 500 !important;
+  font-family: 'Inter', sans-serif !important;
+  cursor: pointer;
+  outline: none;
+  transition: var(--transition);
+  margin: 0 10px !important;
+  padding: 8px 0 !important;
+}
+.goog-te-gadget .goog-te-combo:hover {
+  color: var(--secondary-color) !important;
+}
+.goog-te-gadget .goog-te-combo option {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 5px;
+}
+.goog-logo-link {
+  display: none !important;
+}
+.goog-te-gadget img {
+  display: none !important;
+}
+
+/* Force Hide Google Translate Top Bar & Popups */
+body {
+  top: 0px !important;
+  position: static !important;
+}
+.goog-te-banner-frame, 
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf {
+  display: none !important;
+}
+#goog-gt-tt, .goog-te-balloon-frame {
+  display: none !important;
+}
+.goog-text-highlight {
+  background: none !important;
+  box-shadow: none !important;
+}
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 40px;
+  right: 40px;
+  background-color: #25d366;
+  color: #FFF;
+  border-radius: 50px;
+  text-align: center;
+  font-size: 30px;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  color: white;
+}
+.whatsapp-float img {
+  width: 35px;
+  height: 35px;
+}
+@media (max-width: 768px) {
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    bottom: 20px;
+    right: 20px;
+  }
+  .whatsapp-float img {
+    width: 30px;
+    height: 30px;
+  }
+}
